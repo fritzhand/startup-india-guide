@@ -1,5 +1,65 @@
 [
   {
+    "id": "ext-d529b136446d",
+    "type": "external",
+    "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+    "date": "2026-12-18",
+    "year": 2026,
+    "summary": "Over the past five years, Sugar.fit has built a proprietary metabolic health dataset comprising more than 1.6 billion glucose data points, 14 million meal logs and nearly 20 million minutes of doctor and health coach consultations.",
+    "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+    "source": "YourStory",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk"
+  },
+  {
+    "id": "ext-8f2c057f17cd",
+    "type": "external",
+    "title": "UoH incubated Arthro Biotech secures BIRAC-RDI fund",
+    "date": "2026-12-18",
+    "year": 2026,
+    "summary": "Arthro turns them into insect protein meal and lauric-rich oil, which replace fishmeal in feed, and frass, an organic fertiliser.",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/uoh-incubated-arthro-biotech-secures-birac-rdi-fund/article71829656.ece",
+    "source": "BusinessLine",
+    "sourceTier": "Business daily",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMiygFBVV95cUxOeEJFMjV1ZC1NeUZCN2QyT0ZpMTlDblpSQUFFSnppSVh5cmxWMEJ0OHQ4UkgxQ3cyZ282TjB6aTM2b3h5MFR4S0NaX1J0eWxSVWFpR1BqOGJ6TGg0ejdpMUNMdG9xQlY1Y3lycTFwYkhNVG85SXh5eWFzQi0tYTllbWcxMkY3SnlBeURCTjhoeG5jejZlWTBFSXdoY2tDWGo4eUI1emM0b09DRlBIY3JrdFphcDEycGIzMDZDSzZpX29XbGtkbHA3VjhB0gHQAUFVX3lxTE1HeGtzaEZfdzF3NFlkR2ZYel8wZmpCMGREcFdZcjMtLWUwR3VtWVgzeTBiUmJBRFVxRTNTalBxRnNFT1pmeG1fOEUyWDIybXZweEgwaFBaTGplb1hXVmhvSUpHdDVZN1lOYXNQcG5fMHdVRUg0TnJtQVl1Ykxpbl9QaWxuT3JpcHRIMnZoMDB4RTdIdjBiS2k1dmNEeXVkVEF1YVNCR0JnbU9CSmNYVTJPcnNPeWNfRjg0U04zWEIxX3ZKa25NUDA4NUFTQWtMcF8"
+  },
+  {
+    "id": "ext-bc9fd3958561",
+    "type": "external",
+    "title": "A Guide to India\u2019s Deep-Tech Revolution",
+    "date": "2026-12-17",
+    "year": 2026,
+    "summary": "",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/india-deep-tech-takes-off-as-skyroot-in-early-talks-to-launch-jio-satellites",
+    "source": "Bloomberg",
+    "sourceTier": "Wire",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMiygFBVV95cUxQWUczOVhBckNKcWRwT2kzMmkxbWNQYmxZNDd4LXByRUhMc0NIWHdmRUY1czFXN1dtSlRPME10ZXlEd2d4TnZxeVhENkhEelQtSUxyMElBRFNmdFYtRXQyQndEaHdMQUlMSTV6aGQ5cnUydEJWSFEzZG14b3R5M1BTQkdDdUpORUhDTGhSVm1tdnpWSTVGcm5UUU1ZYS1HUFp0bWNORV80YW1ibzN2ZGZFTUxQdVhaajdrN2R0TVlkSmk5UjY4TVl2eld3"
+  },
+  {
+    "id": "ext-3394ef85cf67",
+    "type": "external",
+    "title": "India's deep-tech funding hits record $3.1 billion in 2026 as deals shrink",
+    "date": "2026-12-17",
+    "year": 2026,
+    "summary": "Funding rounds fell 42 per cent to 348 in 2026 as capital flowed into fewer, larger deals, while seven Indian deep-tech companies attained unicorn status, Tracxn data show",
+    "url": "https://www.business-standard.com/companies/start-ups/india-s-deep-tech-funding-hits-record-3-1-billion-in-2026-as-deals-shrink-126121700741_1.html",
+    "source": "Business Standard",
+    "sourceTier": "Business daily",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMi4AFBVV95cUxOdnd4cm9LdHhSaUI3cEh4RUw5WWdMZ1JUelBVUG1QMlhaV3dHRmhVOUljQ3R4bUFpSEVqTTFISlBHYlpJNUhsbDV3Q2N2S0tTY3dobFBYSzh1U0xoUmZpM1RDdzU4c29VYm9qOWJfd21vZjh2XzJqYU5iaDRfbFBxN21xeFMtQ2tmLWNuaV83Ty1jOThaM3k0RkNsRFFUMTZ2V0l4T0NDWDI3TW9QOTNFZDZyODlPYlBvVUtaaG93TXRJRzFnc1hGTDA0TjY2a3dadlk1ZW5Ocmg5a3RKQWI2ONIB5gFBVV95cUxPVk5leDNBRHpmYWRZU1hmOERob0dQa18wSEJjLTNJM3QtMEhISHN4cjdadDJnZUxaOHpxdVNtLXdxdE1wd2hPeEp6NHllOWFxbUpYQlg0MmtjOHBTalBJOEVmaFJJRGQ1QXBDLUczSDVLNkR6Z2NwRWI0ZVIzYW1Kdkx4MldDU1B0Wkk1b2JJdmFRZTZrZjVoWF9NM1p3TWhUb2VEVDVXU0hTajhoOEZQTVl3UEhIMmUzb3k1djU1ckZqZTd6RlZTbnRBRFlzUC1USXYxaDVNYU1HMGUxTkdDNTMxQWN6QQ"
+  },
+  {
     "id": "ext-ff4bab84fb69",
     "type": "external",
     "title": "Compute, customers, and policy: What India\u2019s AI startups need to grow",
@@ -15,34 +75,34 @@
     "gnId": "CBMiiwFBVV95cUxNV1M5VzVhQlVUTzZvM3kyRG5NR2lORklHZjNJTWtqdkUxcXZMdlFJQmNUck5TbXBKYldJMjJkWGxxelFiMEpnaUZnNEFjYmtDTjNac2F3WHBGdXRzVUF4R3FxZTBpZjdJVnFicEQ3TXBONW56WEhxQVJPS3ZzUGRWeGlmLWdfbExjUndN"
   },
   {
-    "id": "ext-2779b3c27c36",
+    "id": "ext-8bb8c838c9bc",
     "type": "external",
-    "title": "Exclusive: Former Swiggy Executives Raise $2 Mn For Fitness Startup FreeFly",
-    "date": "2026-12-14",
+    "title": "India-US trade deal: Startups across apparel, manufacturing, deeptech eye bigger share of American market",
+    "date": "2026-12-15",
     "year": 2026,
-    "summary": "FreeFly has raised $2 Mn in pre-seed funding co-led by OTP Ventures and Centre Court Capital",
-    "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
-    "source": "Inc42",
-    "sourceTier": "Startup trade",
+    "summary": "A potential shift in global sourcing, preferential access for labour-intensive exports and lower compliance costs could open opportunities for Indian startups, though manufacturing scale and execution will determine how much they gain, founders told Moneycontrol.",
+    "url": "https://www.moneycontrol.com/news/business/startup/india-us-trade-deal-startups-across-apparel-manufacturing-deeptech-eye-bigger-share-of-american-market-14104651.html",
+    "source": "Moneycontrol",
+    "sourceTier": "Business",
     "tags": [
-      "Startups"
+      "Business"
     ],
-    "gnId": "CBMingFBVV95cUxPTlBuSVl5bV9nal9qOTNMa256TW1HQUdMb3E0d3ZiaWQ1ZDJsbThCendYTFR3RHJxSmtHRlRfcVhrTkJVOVAtYnpvU2tBT3MyXzVKSjJpU043VjJQY1BVa3hXcXh6NHkyQ2NXR2o0MFRnYTRFY0ZmbVp4WkNvMHpZVnQ3eVdXZ0RFVHRITU1MNjJvQzBabjJwb3Y0UmZUdw"
+    "gnId": "CBMi-wFBVV95cUxOY20tcnA3OGx4WmpmR3d5UktZVnlFRGJWTFhJTEdueHZkaGhpNi1zZUxVekgzeUN3a1RUTHEtN2prTmdsUXBDS3QzcEc1ZTU2bHVrTmtxMmtNanVQXy1hNnhxX1ZzNTdMSW1GQWVNbEktdlQ0dFVobVdxS3U1clp4d004M0FEUmlPWnVwdmV2V1BBMTA4Y1cyeHFYRjAwZmNFTFQxNllUSWFXX0lXMW9uNjI3cXVBZldQZGNQNlNfR2xBOXVJSDZuZmpMVmhFZ3Z4QWtkcDloaUpzU3EtMmhMbDJsMHZqMklXejlxUm9HVElIR29nRGtrZkhFZ9IBgAJBVV95cUxNVVNaMFIwOXR6QnZjanpjenp6cl9LNmVzN2dyYXNYblRaN2JOcUg3SkZUc3J5SXBBak12Q2ZfWnM5bEdjbHM1VllZb0VQeUdXT3ZhbWR2QWZ5RkRENzFSem5HNlpodldiZFJheExsNXNsQWh5OUxiT2pLYWpwN0pxb1kzZ0ptbGhySVdUa1VoRmVXZ1htaHZLSW9zZVpvVG84ZXRsX0IwYm5UcklUaXd3b1EwcWxvRXNzbEhYLWk0SGZfMUVLUHF3RHdQRnZ4X254UjBIcmUzUkN1NnJnZjFqd2d3X2FUOENGd0VUc29fRVo2Z3FFUWRCUFhYTGZyRDN5"
   },
   {
-    "id": "ext-48a6735d48c9",
+    "id": "ext-1b635cd17640",
     "type": "external",
-    "title": "What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir",
-    "date": "2026-12-14",
+    "title": "India\u2019s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country\u2019s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students",
+    "date": "2026-12-15",
     "year": 2026,
-    "summary": "Fintech dominated funding activity last week, accounting for nearly $290 million, with significant contributions from Oolka and TBX.",
-    "url": "https://yourstory.com/2026/12/what-december-lull-startups-raise-403m",
-    "source": "YourStory",
-    "sourceTier": "Startup trade",
+    "summary": "",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID",
+    "source": "Press Information Bureau",
+    "sourceTier": "Government",
     "tags": [
-      "Startups"
+      "Policy"
     ],
-    "gnId": "CBMid0FVX3lxTE5LUTJTek9ld25SRW9iUHhUcXZibDhHM0NVTDROZ3Q2S2MtdUYtandyWTYzN1RmRk1rbS1rNjNIN2d2RGhUcXUyLVRDNDFtYkh0UmVxNWQ4YWxFOWVTX2JPTC1Wb1JtNHVGc1V2QVZfS045aUZVb2Uw"
+    "gnId": "CBMiaEFVX3lxTE5EVUJnTzBySnJCRERtb0xmVzBLLWNNQVNqbWU0emFCQmd6bEp5MFlxRlZaSkVwVl92Mk10QzZvU0V4ZTZMUnMzZVJsQ1I4SDlSbVJCb3RoRjFRMUV6ZUZRVjVUX0NCNlNU"
   },
   {
     "id": "ext-8960375fb29d",
@@ -75,6 +135,21 @@
     "gnId": "CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN"
   },
   {
+    "id": "ext-a146b5ad7334",
+    "type": "external",
+    "title": "Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
+    "date": "2026-12-12",
+    "year": 2026,
+    "summary": "This week, 28 Indian startups raised a total of $390.47 million across 8 growth-stage, 18 early-stage and 2 undisclosed funding rounds. The ecosystem also witnessed. Weekly Funding Report",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403",
+    "source": "Entrackr",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMi4gFBVV95cUxPTDlpTHRydlp0UE55T1p5bU55VGFrTVl3VmhvZDdPY2JVMVZKWnpKSHZpUG9INDVyVVhBOEY2bkh6ejNYX25yQnd2aGdrczdHbWlQM0s4SDdMclk3MmZvWjc0VGlubUVYdXFvLUIzbklLbHlaamdOR0lvN2Y1UzZPeEpBby1fRHZIamczZ3VZbzdFWmk3ME1GejZXdGVMb3hGekZ0dC11RURCN2FQc0draWxEOWFrTUpPa1VuN1c0SXFPX2dOTGlyMVBEdVJDOFRhTTlMN2NpWjRVaDExLW1XbVFR0gHiAUFVX3lxTE9MOWlMdHJ2WnRQTnlPWnltTnlUYWtNWXdWaG9kN09jYlUxVkpaekpIdmlQb0g0NXJVWEE4RjZuSHp6M1hfbnJCd3ZoZ2tzN0dtaVAzSzhIN0xyWTcyZm9aNzRUaW5tRVh1cW8tQjNuSUtseVpqZ05HSW83ZjVTNk94SkFvLV9EdkhqZzNndVlvN0VaaTcwTUZ6Nld0ZUxveEZ6RnR0LXVFREI3YVBzR2tpbEQ5YWtNSk9rVW43VzRJcU9fZ05MaXIxUER1UkM4VGFNOUw3Y2laNFVoMTEtbVdtUVE"
+  },
+  {
     "id": "ext-9f8541e43122",
     "type": "external",
     "title": "From Navi To Raphe mPhibr \u2014 Indian Startups Raised About $410 Mn This Week",
@@ -103,6 +178,21 @@
       "Startups"
     ],
     "gnId": "CBMikwFBVV95cUxORkdjbUVkV2tCMGVOZDg3TTc3Q3lXWjlsVlp2ZEpxYTVrV0ZuZUlSMlE5a1lvaTNJaXV2X095a0N4NGJITUVYZ25iajFVQXA0TlF5UmNqb2ptMjk0eWk1aEEwM3VJaEI4dDFOeWY0d3NmMHhZNE16OXdqWU9jdVgwQWhpVFR4SldaUTN0bzhqZVJ0RVU"
+  },
+  {
+    "id": "ext-45894eed4709",
+    "type": "external",
+    "title": "Bertelsmann India Investments looks to deepen bets on deep-tech startups",
+    "date": "2026-12-11",
+    "year": 2026,
+    "summary": "The investment firm sees growing opportunities in artificial intelligence, advanced manufacturing, healthcare technology and industrial innovation over the next four to five years",
+    "url": "https://www.business-standard.com/companies/news/bertelsmann-india-investments-looks-to-deepen-bets-on-deep-tech-startups-126121100991_1.html",
+    "source": "Business Standard",
+    "sourceTier": "Business daily",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMi2AFBVV95cUxNM1RVYVFwU05XQVlGdzJTcmdtZXB2Uk1kZmJmazhaYnRsZXItQTFGSDFrcUdLaVk3OFhKU2JJTENsMm1xODIwd0MzcFZKVzZqbUZyLU5NclpWUWFvcVRyRk1BZC1EQ2tBS1dmYlllTUZZaG5lN05jalZXZlpRUjdNVHFKbjk3X19VSTlQMGtfZFBJSkdCQl9vZUZjcTh5QmNSVW5HRE00UDdsa3pwbHVCNWdaQ3ZJWlpfVFpwVXZKd1VIN1NLYWNEUGdmY0ZMZjJ4dVJvcVplekHSAd4BQVVfeXFMTVhVSTg4LUZoRm9SZ0d0eV91dG5wZUI4b0VwWVM4MWh2aW9vWFoyWk9jbElUZEg2d1VpX2ZSSEt2eVRERXc5UG5hN1BCM3piRHNqMDlfQy12S0tKWE5TRm5TbVRJZ0F5WWZJWTdmTTZEWlp4VXBnS3ozSlY2ZHRxSVVHbWhSUXNpT0lDa2ZmdGFpczZPdFhyUkpDMFhjZXREd25Ia01yX2d4WFRUSlNoQmJUUUs0Ty1lWTNxVFpnaS03VUF1UzdmY2kweUNCX2JLTVAxMUVZMjYtMjhmX2J3"
   },
   {
     "id": "ext-f36d63a90063",
@@ -135,21 +225,6 @@
     "gnId": "CBMisgFBVV95cUxQeDdMQnJDek0zMHJ4WFpodExoR3UwcUFSNlQ4Rlp4ZjAyclpPcmNJZmtheEM4OFBHU0F0MGF2YW9faS1nY0NheGY5Uk92RDRRZ1A0dHhiRnpWRjFXTmpTQzRNRU1EZkJIN2RKcERZVHlWODVZV0htQ3dPR1hOMHo5Z3F3enhOWWFlNE9CbzVoTXZlcExqeWdoWmV1NklHOTE4akE1d0tnQl8zcDZDZkZuSEFB"
   },
   {
-    "id": "ext-1e444746011e",
-    "type": "external",
-    "title": "India Accelerator launches Guwahati Hub, announces Rs 100 crore push for North Eastern startups",
-    "date": "2026-12-08",
-    "year": 2026,
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTDE0cjhpNjhpdDA1OGZzUDN2N00xMHdsd3JYRE9IdHhKRnNrMkJsV2FqUnl5S3ZoQmE2STlXS0tkc0ZFcTlVSUJzcU1IdzFNS3RSUlhuNjR3aTBYdEd4a0hseWs2dFBIMzM1bzNkZlcwaWt4M1lCNWZybG9ndjZXVHgtUHVTWWZVRUh5VlFDTXpaTnJqM3VKT2NfSWI4UUp4UDBBN3I3N29pVm1qdFdzRFN4c2lGZjNGQVhKN1NxVkNRX3BSUmtxX3dWdjBCNzZGQVN4d0xJalE5SkFodU5OblhhOHVEY3Z6OVU3eVNzV2XSAfYBQVVfeXFMT2NxWlVELUpxZVpxNEVmSWNpN3JzR1BKUTNQUkNfM1FVVXItY3JIMkQ4VGRqSXZvbjFaX2VyN0dXZGdueGllT19tSl94elRiZzhTa1dadzZKS19jLTVQWTBSbzRhYzZfVXZwcHo3Mkd5SHZjTjZkYzBEMERFM1JyY1k2MGtLWk1tekt0eVBvc0ZfZzRTajRNVGVNVXR6M1pTdllVM3RfR0xuYVFTeEVJc1JyaXRDSkV5Y01ELV9zMmVGNUdQNVB1ZUlnV0ZKQnBOSE9qLUdQbkJYNU9zaTZEd3JUNExrSURyekhnRHQ5Yk9tZnhGdkRR?oc=5",
-    "source": "The Economic Times",
-    "sourceTier": "Business daily",
-    "tags": [
-      "Business"
-    ],
-    "gnId": "CBMi8AFBVV95cUxPTDE0cjhpNjhpdDA1OGZzUDN2N00xMHdsd3JYRE9IdHhKRnNrMkJsV2FqUnl5S3ZoQmE2STlXS0tkc0ZFcTlVSUJzcU1IdzFNS3RSUlhuNjR3aTBYdEd4a0hseWs2dFBIMzM1bzNkZlcwaWt4M1lCNWZybG9ndjZXVHgtUHVTWWZVRUh5VlFDTXpaTnJqM3VKT2NfSWI4UUp4UDBBN3I3N29pVm1qdFdzRFN4c2lGZjNGQVhKN1NxVkNRX3BSUmtxX3dWdjBCNzZGQVN4d0xJalE5SkFodU5OblhhOHVEY3Z6OVU3eVNzV2XSAfYBQVVfeXFMT2NxWlVELUpxZVpxNEVmSWNpN3JzR1BKUTNQUkNfM1FVVXItY3JIMkQ4VGRqSXZvbjFaX2VyN0dXZGdueGllT19tSl94elRiZzhTa1dadzZKS19jLTVQWTBSbzRhYzZfVXZwcHo3Mkd5SHZjTjZkYzBEMERFM1JyY1k2MGtLWk1tekt0eVBvc0ZfZzRTajRNVGVNVXR6M1pTdllVM3RfR0xuYVFTeEVJc1JyaXRDSkV5Y01ELV9zMmVGNUdQNVB1ZUlnV0ZKQnBOSE9qLUdQbkJYNU9zaTZEd3JUNExrSURyekhnRHQ5Yk9tZnhGdkRR"
-  },
-  {
     "id": "ext-73f1430b899c",
     "type": "external",
     "title": "India Accelerator launches Guwahati hub, announces Rs 100 Cr investment",
@@ -163,6 +238,21 @@
       "Startups"
     ],
     "gnId": "CBMirgFBVV95cUxNYklBVzJKVkZXaTRhSFVMaFBoVkJBS0kyM0EyZWg1WWVSVk40ZjlXbkF1TmVHdnNESkZvWktJdkhMVHAtS0lZOW5CUXEzMEdKZm5VVnlaeVRwNnV3T0d0M2k5UGc2MEhhdjFBQTdyV2kxcTNRWVQ3bVFxZG9RNkF6anFXanZKblBnQUxZT0VFZUhid3VHMnJwUktXU2xXNEt6Y3B3WTNseFY2Rl9KSGfSAa4BQVVfeXFMTWJJQVcySlZGV2k0YUhVTGhQaFZCQUtJMjNBMmVoNVllUlZONGY5V25BdU5lR3ZzREpGb1pLSXZITFRwLUtJWTluQlFxMzBHSmZuVVZ5WnlUcDZ1d09HdDNpOVBnNjBIYXYxQUE3cldpMXEzUVlUN21RcWRvUTZBempxV2p2Sm5QZ0FMWU9FRWVIYnd1RzJycFJLV1NsVzRLemNwd1kzbHhWNkZfSkhn"
+  },
+  {
+    "id": "ext-1e444746011e",
+    "type": "external",
+    "title": "India Accelerator launches Guwahati Hub, announces Rs 100 crore push for North Eastern startups",
+    "date": "2026-12-08",
+    "year": 2026,
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTDE0cjhpNjhpdDA1OGZzUDN2N00xMHdsd3JYRE9IdHhKRnNrMkJsV2FqUnl5S3ZoQmE2STlXS0tkc0ZFcTlVSUJzcU1IdzFNS3RSUlhuNjR3aTBYdEd4a0hseWs2dFBIMzM1bzNkZlcwaWt4M1lCNWZybG9ndjZXVHgtUHVTWWZVRUh5VlFDTXpaTnJqM3VKT2NfSWI4UUp4UDBBN3I3N29pVm1qdFdzRFN4c2lGZjNGQVhKN1NxVkNRX3BSUmtxX3dWdjBCNzZGQVN4d0xJalE5SkFodU5OblhhOHVEY3Z6OVU3eVNzV2XSAfYBQVVfeXFMT2NxWlVELUpxZVpxNEVmSWNpN3JzR1BKUTNQUkNfM1FVVXItY3JIMkQ4VGRqSXZvbjFaX2VyN0dXZGdueGllT19tSl94elRiZzhTa1dadzZKS19jLTVQWTBSbzRhYzZfVXZwcHo3Mkd5SHZjTjZkYzBEMERFM1JyY1k2MGtLWk1tekt0eVBvc0ZfZzRTajRNVGVNVXR6M1pTdllVM3RfR0xuYVFTeEVJc1JyaXRDSkV5Y01ELV9zMmVGNUdQNVB1ZUlnV0ZKQnBOSE9qLUdQbkJYNU9zaTZEd3JUNExrSURyekhnRHQ5Yk9tZnhGdkRR?oc=5",
+    "source": "The Economic Times",
+    "sourceTier": "Business daily",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMi8AFBVV95cUxPTDE0cjhpNjhpdDA1OGZzUDN2N00xMHdsd3JYRE9IdHhKRnNrMkJsV2FqUnl5S3ZoQmE2STlXS0tkc0ZFcTlVSUJzcU1IdzFNS3RSUlhuNjR3aTBYdEd4a0hseWs2dFBIMzM1bzNkZlcwaWt4M1lCNWZybG9ndjZXVHgtUHVTWWZVRUh5VlFDTXpaTnJqM3VKT2NfSWI4UUp4UDBBN3I3N29pVm1qdFdzRFN4c2lGZjNGQVhKN1NxVkNRX3BSUmtxX3dWdjBCNzZGQVN4d0xJalE5SkFodU5OblhhOHVEY3Z6OVU3eVNzV2XSAfYBQVVfeXFMT2NxWlVELUpxZVpxNEVmSWNpN3JzR1BKUTNQUkNfM1FVVXItY3JIMkQ4VGRqSXZvbjFaX2VyN0dXZGdueGllT19tSl94elRiZzhTa1dadzZKS19jLTVQWTBSbzRhYzZfVXZwcHo3Mkd5SHZjTjZkYzBEMERFM1JyY1k2MGtLWk1tekt0eVBvc0ZfZzRTajRNVGVNVXR6M1pTdllVM3RfR0xuYVFTeEVJc1JyaXRDSkV5Y01ELV9zMmVGNUdQNVB1ZUlnV0ZKQnBOSE9qLUdQbkJYNU9zaTZEd3JUNExrSURyekhnRHQ5Yk9tZnhGdkRR"
   },
   {
     "id": "ext-303e674c7941",
@@ -223,6 +313,21 @@
       "Startups"
     ],
     "gnId": "CBMi4gFBVV95cUxPNXk2c1c4U1g5V2d5eDNGQmxrR2xQb0hwcnNhWnZyOE1fZmpGTHlwRHI2cTJCeldvNGI5NGJXRDdOMVJHR24xOXNKZzg1eDRQN0JhUjR4RWV0X0lBTHd1b1Z3X1dVYUZ1LTVPR2dzZTNmejk5U3JYclpna3l0SUF4djRNR012anlDVTJuVDZUc3dJenVIU2dkdXA4WnBaWmN1dERlUHhlRDhkN2RRckdvTVZDbFpmbjY0NURVUVBockR6cmdIUGU2a3M3NkRlVGF3MzMzeEp2S0dkVjFQaTFIX1BR0gHiAUFVX3lxTE81eTZzVzhTWDlXZ3l4M0ZCbGtHbFBvSHByc2FadnI4TV9makZMeXBEcjZxMkJ6V280Yjk0YldEN04xUkdHbjE5c0pnODV4NFA3QmFSNHhFZXRfSUFMd3VvVndfV1VhRnUtNU9HZ3NlM2Z6OTlTclhyWmdreXRJQXh2NE1HTXZqeUNVMm5UNlRzd0l6dUhTZ2R1cDhacFpaY3V0RGVQeGVEOGQ3ZFFyR29NVkNsWmZuNjQ1RFVRUGhyRHpyZ0hQZTZrczc2RGVUYXczMzN4SnZLR2RWMVBpMUhfUFE"
+  },
+  {
+    "id": "ext-f772fec5e365",
+    "type": "external",
+    "title": "BIRAC\u2013RDI Fund backs first set of biotech startups; Anubal bags funding",
+    "date": "2026-12-03",
+    "year": 2026,
+    "summary": "Biotechnology Industry Research Assistance Council (BIRAC) announced its first set of biotechnology startups that have received funding under the RDI...",
+    "url": "https://www.vccircle.com/biracrdi-fund-backs-first-set-of-biotech-startups-anubal-bags-funding",
+    "source": "VCCircle",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Funding"
+    ],
+    "gnId": "CBMimgFBVV95cUxNMWJNTUJ1bWJMZVRMNFRjSzh6SS1LaEt6RjJtNUZ2LU9HQm5LLVZ0c3hSMjZ0bkpnSjBuY0dPN1BtNWE0cXRrNENKbWVFVVI4VkNicTRZSmRNN2owMFp4UDVqV1M3Rk8tRHJqLWJ2NnpFXzc2SU1yWUNBcHYtM1ZyY1BXbFc1R29wT1ZNQzBwa3lhbVRDdXBxRXJn0gGiAUFVX3lxTE1hOWxmbmpxanhETmprYzc3NHF6b1IxM3Q4WExQNzBBUzJ1emNILXFMc0ZGTHpVVG9uM0hnTmo3Vk9Wb2xrUThPcXFlTUV4TlNFUk16eC1NOGFLOWZyZVdXekxTTXRjX0ZQcTdRR1pGVEFrTDE1YWI0VzBPcWxIZFQxZmR0aTJFZy1NUGRqZWZFZS1QWWd5bHZvdXczcnk5Y2J3UQ"
   },
   {
     "id": "ext-285d0cb3565e",
@@ -315,21 +420,6 @@
     "gnId": "CBMi7AFBVV95cUxNSFIybFRfdXYyLVlQcFZJaWhDV0RVVXU4akVXVV9MNFRzTkRBRlNYZEhDZ19jSzdOdE9qVXZsLUVBc3FQbnVlN1RHcEk4VGpJa2M0cGtWdExPOWdRTUVPNlJaakZZLWNuV0ZrYllMZ1d0WE9waXpodHg1cnRKWVREZWpsYzZMdko1LW1uUUJZdjFFdkpsRVcwdEVYV0wtRTViVTBNOTY4ak5Db1B5dTlFZl93V1JZQ0dtMXFnZnIyWWg5Z1RZckhSYzBfaUFOcUJWZ28wR2ZGUkFHRUtkYlNGb2YyVHZnZm1mQ1FhUNIB8wFBVV95cUxOQUFEVTQ0bTVGdXBhYzFMX1RQZHg3bGM4YS1pdXBaLWNsQjU2RHpoanFqdEtGdG1PNXExTXhfTXpzd0lkcGRKX19QSzhTVHNfaE1XdnRlVGJCdHAtajljV0tRR3ZNd3hKa3hOTUwtemx0VVlJQ0M5U1lVR0lFQnNDNTZBOW51MDU5b3dkbVhzNUkzSGhBeUZnMkJLLXlzblNpYk1zWXN2T1dCSjlJeE9vaFp0azdDS0FkUTZRenkxSFJQTUVwb1FBTlNoNk9JTktjNkZYM29qMG5mdE8tNTY5MUlZXzBHM1lzd3RXcnlLeDhtM0E"
   },
   {
-    "id": "ext-889fb69ab7c7",
-    "type": "external",
-    "title": "Ripik.ai raises $14 million in a Series B led by Gaja Capital",
-    "date": "2026-11-30",
-    "year": 2026,
-    "summary": "Ripik.ai will use the fresh capital to strengthen its proprietary Vision AI models, extend the platform beyond vision into a comprehensive Asset Command Center spanning digital twins and robotics, and expand its customer base across India and international markets.",
-    "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
-    "source": "YourStory",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMimwFBVV95cUxPenZqRWxLLU54d19uS2g1ZGx1Sngxb2tOWDhzZVBBdFBTZXNGYlIxdEFwWHd2RTh5UWkybHNMV19oZ01EX1JkLW1WRy1ieXJuOS1aWkdWeTUtUDNUVmpXc3BzNVcxVFZhN1Z6RUxmTkdnY01lN3hXV015S0hfYTJ1NmZMUEZwbGJQa1ppc1FLc3JXQ1lSd1ctSGUwQQ"
-  },
-  {
     "id": "ext-b644e5ef0e86",
     "type": "external",
     "title": "Nimida Capital\u2019s Nambiar on sector bets, fund-of-funds plans, and more",
@@ -390,51 +480,6 @@
     "gnId": "CBMikgFBVV95cUxQekljc0V2ZFRaNURZbWhiZXZOczNGM0RxcG8tdWNpcmdJU3BMV0NoNUJHZllaWlpsTktxRGpFb0xaT1pJQnd0RDFKWU5GcWJDZjFscXlrSDRaUGd2eXd1TzZwQjFIaC1kRHVtMzBWRUxNVEdBaXhPLWtwTG5tZUttQ1A0WXhlYnA5d1NrQ2E3OW85Zw"
   },
   {
-    "id": "ext-3d6034ffd2ed",
-    "type": "external",
-    "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
-    "date": "2026-11-28",
-    "year": 2026,
-    "summary": "The venture investor says active GPUs could reach a million within two years and that a wave of startups is set to join the \u20b91 trillion club",
-    "url": "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html",
-    "source": "Business Standard",
-    "sourceTier": "Business daily",
-    "tags": [
-      "Business"
-    ],
-    "gnId": "CBMiygFBVV95cUxQOHlMX0JlcmE1SUp2UWs1ckVjN1NLTjJuakFGN1YzVm9jU2VTMnB4TU5jRlM2c1FSNVZ3NHZ6QVRpaFpXVUxoT2lTWVI3ZnR0amtjaWtBdHhjUUhlcmxvUW0wYmxkMEdBZFpoRXlLX0g4aWhxOHdZcXVIbEpSUFkzWVNCbnctTkZtelYtOVQxWlFtemtJS0s4YzJRZlE5UkhwMkF3Y09maElqNHB4akxBRDdpemx5VHFvbzh5RXhCbHNDV0xQN2tlZDFB0gHPAUFVX3lxTFBaVm1WV2NvbTJ0QXJIMHRaUjdvdW9pNDYzU19tT3M4VDBVc3JtN0QtZHEtRXdLanNoOUkxMGZRTTFkdE5ia1ZDZy1QZ1RacXpyTHEwRTBGQ2h3TDRoNW54MnJob2NXeWY0VkNwV0pfWUZlbHVMdWZHX3J2NEh5WlVGaUtVdTlFSE9qR0dsbzV3T3BTZnh4Sl9ydzYxOExtWERNREtrd253eEVIem01c1J0dWNkWHRncjdOalZpdXFYVUxFRlpxbDBnOFN4YmlLTQ"
-  },
-  {
-    "id": "ext-839e72d18635",
-    "type": "external",
-    "title": "(Weekly funding roundup Nov 21-27) VC inflow dips on modest deal activity",
-    "date": "2026-11-27",
-    "year": 2026,
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDlKSVZQX0dUcFZFVnQ2OFhFWXN2VllXSEhpYmlEZXZrMDl4Y1JhdnR5UGpua2FKVDBkRlNmM1JBYzRPUHZCbEk1Rmd1Y0UtUFFuNWp3TDNId2Z0UG0teGg5T1E2Yk82Umg2VGFUUmg5MFVCTlljU1VCN3otY19YaDJVc1NPYThaMGtnX2VPeGFqcGtIZ0RVZnI4c1k2X1RWOVJr?oc=5",
-    "source": "YourStory",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMiowFBVV95cUxPTDlKSVZQX0dUcFZFVnQ2OFhFWXN2VllXSEhpYmlEZXZrMDl4Y1JhdnR5UGpua2FKVDBkRlNmM1JBYzRPUHZCbEk1Rmd1Y0UtUFFuNWp3TDNId2Z0UG0teGg5T1E2Yk82Umg2VGFUUmg5MFVCTlljU1VCN3otY19YaDJVc1NPYThaMGtnX2VPeGFqcGtIZ0RVZnI4c1k2X1RWOVJr"
-  },
-  {
-    "id": "ext-473f191461e2",
-    "type": "external",
-    "title": "Startup News Today: DPIIT, Flipkart, HealthKart & AI Funding",
-    "date": "2026-11-27",
-    "year": 2026,
-    "summary": "DPIIT",
-    "url": "https://www.tice.news/tice-dispatch/startup-news-november-27-2026-dpiit-flipkart-healthkart-12845984",
-    "source": "TICE News",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMiogFBVV95cUxPb2szWHFQbW1samZSUmk1cmRnX1JSb0dFSjB2Y2d6YTlyY0oxMnNST0lHWTFJZk5YWThDVlVHdmxITXo3cF9PV2FqZGo2bUxscDB6SEN6VnNwckgtc3ZsUlgyNzgteEpIOTYxZDRHN3FYSXV5Sy1ydVo3bTFnNDBRZ1lOR0JEVEF4QTdlUGlBcUdIUlJ1LXFiY2xad3lMTV9IRGfSAaIBQVVfeXFMT29rM1hxUG1tbGpmUlJpNXJkZ19SUm9HRUowdmNnemE5cmNKMTJzUk9JR1kxSWZOWFk4Q1ZVR3ZsSE16N3BfT1dhamRqNm1MbHAwekhDelZzcHJILXN2bFJYMjc4LXhKSDk2MWQ0RzdxWEl1eUstcnVaN20xZzQwUWdZTkdCRFRBeEE3ZVBpQXFHSFJSdS1xYmNsWnd5TE1fSERn"
-  },
-  {
     "id": "ext-35733f385374",
     "type": "external",
     "title": "India\u2019s protein startups raise $46 million in 2026 as funding rounds decline",
@@ -480,21 +525,6 @@
     "gnId": "CBMioAFBVV95cUxOTWJDOTRQRkVUYlJVVWNvNjNHc2JxQ2dDcFh2aXpoNGlRSDdKWVFSeUQ4WHU2Y0RkbXBUdGRqalpOVGVYa0tGWFBjWThxYlRGS2hfTTBnSnJpa0ZkcTFVUk5oTmtER21PX3lGeHNwZ0k5UVY2M2RwVnFYUlItbGVBdGRtaFlQUVltMHFwdy10QW9lTl9tSE54R2RfNkRydFBz"
   },
   {
-    "id": "ext-0562ce796a16",
-    "type": "external",
-    "title": "OpenAI, SpaceX Backer VU Venture Partners Enters Indian Startup Market",
-    "date": "2026-11-25",
-    "year": 2026,
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2RzcmR4OU54Zlh3OWhBclVCUTJQSDE5UVBmUHJaenVmcFVqRVlrM1NGOGxEOTZLX3htUDFfdFY0R3haeU4xSUo4ZU54dmhFSHA5RXltT3NYcmZqYkcycmo5d0N6WGpxNmJfZUNMMDVXdzFlVFNYdmcyRXdhQmFFMzYycV9pUnFTVTRhYmNFNmtVWDVFai03TA?oc=5",
-    "source": "Inc42",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMimAFBVV95cUxQa2RzcmR4OU54Zlh3OWhBclVCUTJQSDE5UVBmUHJaenVmcFVqRVlrM1NGOGxEOTZLX3htUDFfdFY0R3haeU4xSUo4ZU54dmhFSHA5RXltT3NYcmZqYkcycmo5d0N6WGpxNmJfZUNMMDVXdzFlVFNYdmcyRXdhQmFFMzYycV9pUnFTVTRhYmNFNmtVWDVFai03TA"
-  },
-  {
     "id": "ext-9a9d0179c195",
     "type": "external",
     "title": "No violation of AI scheme in Sarvam's Chinese offerings: Meity secy",
@@ -525,19 +555,19 @@
     "gnId": "CBMi0gFBVV95cUxQZm8wNTQ0Z3RPT1F1cjBpWG1Ed09nTW5DM2ZBNXVhaFNJaExBeUs2N3hFUXgweHlqNXRtYzItZmJUUmllZ1U3OGpuLWY3MWlDUXdmVzcxeERmNW5KS0J2RFRaTkZIS1dkaW9Gbk9xZUtjVjdxWUIzbGVRT2J4QlI3aE5jaEZteW5rUmlWemZBbjlJMjl6NkxHUEY4T3cyRUpNUnR1Z2FXSEIxMEdFZHQxdi1FdERxcDJlMkZNMGJ6d2VuRW9oVUhPYXJobTl2TzdKWHfSAdcBQVVfeXFMTkctWUVaQWs3NTRCeVBjT2MtUS1SUzhlWjVmd3JVRkxGSk5ZNnJ0STJ2RFNJeVVvNkdmUHhTTWdwUzQ5TkNXU2lVSWhxOUJ3R2ExMVo2aXpSUGZlMlh6N3Q3al9Pc21UR1lPNEpRMHBTRHVZOVlwQUNaN0JuUFNlSV8yamdCU28tMnZJWUJHOU82Y2pjRTExTUQ0TVItYkdwWS1VRXZWbkxPaHJoN0YyaWFGemdHVlJGSUpPLVlOemozRFNyS2RRUi1JSk9xbDhNXzBBamdSbEk"
   },
   {
-    "id": "ext-995f002a719c",
+    "id": "ext-0562ce796a16",
     "type": "external",
-    "title": "SpaceX, OpenAI backer VU Venture Partners launches VC accelerator",
+    "title": "OpenAI, SpaceX Backer VU Venture Partners Enters Indian Startup Market",
     "date": "2026-11-25",
     "year": 2026,
-    "summary": "In India, VU has invested in Redcliffe Labs, hospitality startup goSTOPS, and B2B startup Arzoo, whose strategic assets were acquired by Mumbai-based Moksha Group in a fire sale two years ago.",
-    "url": "https://m.economictimes.com/tech/startups/spacex-openai-backer-vu-venture-partners-launches-vc-accelerator/articleshow/136149196.cms",
-    "source": "The Economic Times",
-    "sourceTier": "Business daily",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2RzcmR4OU54Zlh3OWhBclVCUTJQSDE5UVBmUHJaenVmcFVqRVlrM1NGOGxEOTZLX3htUDFfdFY0R3haeU4xSUo4ZU54dmhFSHA5RXltT3NYcmZqYkcycmo5d0N6WGpxNmJfZUNMMDVXdzFlVFNYdmcyRXdhQmFFMzYycV9pUnFTVTRhYmNFNmtVWDVFai03TA?oc=5",
+    "source": "Inc42",
+    "sourceTier": "Startup trade",
     "tags": [
-      "Business"
+      "Startups"
     ],
-    "gnId": "CBMizAFBVV95cUxNS0xGN094bUhWcUoyOHJSUTFGWVFxbnhyLWhqanNkN21PLURkQjBSNFZ2U3d5QWp3eEpKRlBONUUwdVM2T09JR04waF83R3g1eFBSb2Yycld2QWVyRENOeG5ZMEZfcDB3SENiaS1uOFdRTjJUU1dja1B5eExGMWFiVVFTNWFaSW1UUDcwX2JCanVab0IwSmZFNnNjTmNQX0tCaW1pM282RkdtdV83MmxDNlhpTXhEYktuMDc0SXdhZmhEbUxKT3JpYlN6ZULSAdIBQVVfeXFMTkFFc2VPeGhERGs0Y0NzaTFhVmd3SElXOEdNaERwTy1jTnFSWW1uRTNUX1VxMVFZSENSNjZRLUVVUzhYelFUVmJjVk54b3BoRzJoSWYtWmhyc0xOOWZ4N1pCNTZvU1JNdXFIZFFUdjk1amctOFRDYlVvVExPek1JdkY0WFFVTHZZQlpuckJTUFQ1bmlfUWhtbWJrREtfVF9seFVrc05laExhd2NyQmMzcEVyUzZUVTRqeVpXQ2NvclpUbndGbFVPWTJ5LVg0cFFKZGFR"
+    "gnId": "CBMimAFBVV95cUxQa2RzcmR4OU54Zlh3OWhBclVCUTJQSDE5UVBmUHJaenVmcFVqRVlrM1NGOGxEOTZLX3htUDFfdFY0R3haeU4xSUo4ZU54dmhFSHA5RXltT3NYcmZqYkcycmo5d0N6WGpxNmJfZUNMMDVXdzFlVFNYdmcyRXdhQmFFMzYycV9pUnFTVTRhYmNFNmtVWDVFai03TA"
   },
   {
     "id": "ext-d4271b54af7f",
@@ -568,35 +598,5 @@
       "Business"
     ],
     "gnId": "CBMi1wFBVV95cUxPTkNmem9tT0g2bnNvbUs5MnQ0cGJabVp0MzVHcG5mb3lmdU03UXJSeWk2YnNfM2hiR0s4MFJqcm5JZmV1dTgzSWtjZVdqNUxvVmI1a056RlpkRlZTam9USnBNX3FWdGVtOGNiZ2ZyblRIWWs2SEoxYTlkYlJwS3ZZQUV5M2tNS1RmaXpmR1hLRTVtWG1neUhQUGFTQVMtRE80VVE1aGtfUEp6Wi1LMzFtaVB4T0hGcmNjUGl4eEFJTHdUall0SXBtQ3BBU0VRM1pLRGkwS2xoZ9IB3AFBVV95cUxNV3FLeHlJM1lmT1MxNHh5U3hrM2R6NkJtOU11ZVBjQmlfNTNFVlNyR3ROM2k3Qjk4eHZRci1YWXRnN3VlclRPbVdSMXdmVWQ2Qldvcm1TUFVIVGdYT09kRW1DNzI1U1Q0UVlvZHZ6QmpzU0VTRTJ5ZUpMdkxyVDlic2JxWll5c2pOa3FYRllyYks4amxUZXhabVRlbEF3Z1dNejR5RUtGckVGcnY0Q3JUWUJnUGxYQzBPODdxelNVOXQ0OWxjeXFXUGZGYlRxZ01qNGRYUUhTMW1ZMF9I"
-  },
-  {
-    "id": "ext-62eb515cae51",
-    "type": "external",
-    "title": "Fintech startup Vegapay to raise Rs 38.4 Cr in Series A funding round led by Prosus",
-    "date": "2026-11-24",
-    "year": 2026,
-    "summary": "The round will also see participation from existing investors Elevation Capital, Vertex Ventures and Eximius Ventures.",
-    "url": "https://yourstory.com/2026/11/vegapay-to-raise-rs-384-cr-series-a-funding-led-by-prosus",
-    "source": "YourStory",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMikAFBVV95cUxOaG0wYloxamZLMk9ncTVqT3ZoTTFxZHNjaV9UdERROU5uM2kxbHVfRU9acVZjb3hJTEFJSU9NWjFUeUpTMVYyS1FFNWhoS3dpM04tVDE2UllzbGlCZ1RiNkRmMFByU1ZHSzJsd1AzQVpFc3h6MGNzbm13TGtvT0RrQ1p0UnZVWXQ2My1wRm1CTDU"
-  },
-  {
-    "id": "ext-f973344828ca",
-    "type": "external",
-    "title": "Enterprise data security startup Matters.AI raises Rs 115 Cr in pre-Series A round",
-    "date": "2026-11-23",
-    "year": 2026,
-    "summary": "Matters.AI gives security teams one source of truth for sensitive data, showing where it is, where it has travelled, who or what has touched it, and whether that use was intended.",
-    "url": "https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round",
-    "source": "YourStory",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMirgFBVV95cUxQT081Q194V2NINDNvckV5aTRXekNMRjlKSGlDdTh2Mi1NaEJkYWdJdWwwaktzTDgzMlgtcFhuV1FzYXFWZGs1VjlmMG43M2d5SUpnTjcxcWJBelIwY2tUcllCNlZMSS1OaWNUbWVaX3MtaENvZk5QRlgyNmpQNkFTT1pURWF3ZFNJS0djRFh5dlBKWUtHYzhDcXAyWkZjQW9SOUVLZnhDbWFwcXBtakE"
   }
 ]
