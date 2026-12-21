@@ -1,5 +1,50 @@
 [
   {
+    "id": "ext-64ebe2676f7f",
+    "type": "external",
+    "title": "10 Big developments in India's deep-tech and defence sectors",
+    "date": "2026-12-20",
+    "year": 2026,
+    "summary": "From a 51 kW laser weapon and autonomous drone interceptors to indigenous chips and satellite navigation, here are 10 key Indian tech developments you need to know!",
+    "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
+    "source": "YourStory",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMikwFBVV95cUxQSmkxSTk3QnJsR1lPUjJacUFGVkdvT2t3ZjkzSHM5TXpXazhwWXQ2NURWTk9SOHNGaTRTRU5yZVZTZmExWjQ1RWNNeFZuUzUwdkp4OHJfaGpJSFh1X1QtRm5aZE1Rb1Z5alZqMWhtNFJ6WUREcVRrRTdpdWFhTWFvTkgyYWg1NEotUjZ1TUdpZ1dFTjA"
+  },
+  {
+    "id": "ext-0f79dfe1c811",
+    "type": "external",
+    "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+    "date": "2026-12-20",
+    "year": 2026,
+    "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
+    "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+    "source": "YourStory",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMiogFBVV95cUxQbmZoTlRiLWlyVWgyTEhFWVYwZnd3b3EwOE94STZ0Rk03TDliR1JlN3BpZEJsaFR1aUxUR0l3NmZTUWxhX0o1WjFQZGVXc09kTWNCMjgtMkRqTS0xQWktT1E4YUZGQmVHUHVFaTd4dGRDeDhPdFJ2QjkzSzNzOE9sWWM2YUZ2ZEJNZ0NfdThPMkw2VG5CdEFkOURCd1AzQm5sd2c"
+  },
+  {
+    "id": "ext-53dafff2096a",
+    "type": "external",
+    "title": "Want to invest abroad? Overseas Fund of Funds saw nearly 11% CAGR over 5 years: ICRA lists top 10 performing FoF schemes",
+    "date": "2026-12-20",
+    "year": 2026,
+    "summary": "Overseas fund of funds have expanded substantially from 2021 to 2026, with AUM in the category at  \u20b940,741 crore in November 2026, an approximate CAGR of 10.99% over the five-year period, as per ICRA Analytics.",
+    "url": "https://www.livemint.com/money/want-to-invest-abroad-overseas-fund-of-funds-saw-nearly-11-pc-cagr-over-5-years-icra-lists-top-10-performing-fof-schemes-11797754605083.html",
+    "source": "Mint",
+    "sourceTier": "Business daily",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMigAJBVV95cUxQYmVNOXdiVXNhWk4yYUJQZ1lyOUVMSjhvNmcxNGNMcC01TDRNNmZfaU15Y0c5SnBUeEJxR2xEb0czcG51Vmc2MjZ5ZkxoYlJ5bTBWMzlPcUlFSlhaWnBQcUsxU2xoTzltY0pjQUtXRmVsYVViNElwcFNhSnJEX29vSmpxTmU2R0NFeldTcFl5Y212RkhEWmNuckhQd2hsZHlNdlpOMnFVNGFTNC1WTi15NTBHdERodzFJZ2tmSm1MSFNHZEpEcGtNLUpiRkJ6Wm1VVnp1Yzl1ZHVRYzBxMFduX3ZJdnptajhkZ2doOHdEeDBYaHYyd3ZWeVJLZENRVFVr0gGGAkFVX3lxTE82UFN5SzZ3Zmd0enp6YW1aTkhoNkZzTmRqNWxUT19HU2hjckRmdEsxRFN5M1FGM0taZTd1SzR3VmNPSW9ZMnF1YXg2YTZPQTNpTkJmSmJNSjFLSUhLMVhtNXNqeFo4enQ1MTl0eG9OOU0tSE42dlRyMXVHUU93b0NBRXpod2dtN3NhQmdQbTdYYmtMQmlWbk5KUWJyclI5dlBYOUN2aFB6MGN0clE3X1JybHRnSjRVbEhEOUxhOWllMlplcnRpS0VrSC1weTNxbjhfWFloQmpUajJramN2RDd1V2dsTWc5UHFFMWNrSHg1SXBBcDRSTmxXdG1fTTNiWWp4NzlHd3c"
+  },
+  {
     "id": "ext-c5035842d036",
     "type": "external",
     "title": "DPIIT revises startup credit guarantee scheme, retains \u20b920 crore cap per borrower",
@@ -30,22 +75,7 @@
     "gnId": "CBMi4gFBVV95cUxPMk5uQS12SzM2U0lXTjJRUVlWOW5oUHZTdGJudk9jb2x2ZmxaRlNVNTR3UTdMWDd6WkVSeC1CcUdwd3Q1WjBUYUtSazFlUmJ4NzFDQXVRSTVLODNIVjNLdzhWSjNYVzlUVnF5Y3hRS3YwRTNvWUxpSUdFeW1pZ1pwQU5HUnl1MnpMNkE0b2lnamJ1NjhJaFBRUnVIb0p2QjM0OEVaaDgxS3hGckx4WVMwcG5kVlFkN09OTmQxSVpKTF9SaUMxbFRuQmIwdVI2STBvcVVqQVhGNGZlNDF1dXdraW5B0gHiAUFVX3lxTE8yTm5BLXZLMzZTSVdOMlFRWVY5bmhQdlN0Ym52T2NvbHZmbFpGU1U1NHdRN0xYN3paRVJ4LUJxR3B3dDVaMFRhS1JrMWVSYng3MUNBdVFJNUs4M0hWM0t3OFZKM1hXOVRWcXljeFFLdjBFM29ZTGlJR0V5bWlnWnBBTkdSeXUyekw2QTRvaWdqYnU2OEloUFFSdUhvSnZCMzQ4RVpoODFLeEZyTHhZUzBwbmRWUWQ3T05OZDFJWkpMX1JpQzFsVG5CYjB1UjZJMG9xVWpBWEY0ZmU0MXV1d2tpbkE"
   },
   {
-    "id": "ext-3f1df7eb440f",
-    "type": "external",
-    "title": "From Skillmatics To Country Delight \u2014 Indian Startups Raised Over $253 Mn This Week",
-    "date": "2026-12-19",
-    "year": 2026,
-    "summary": "Despite this, fresh capital deployment took a sharp hit this week. Indian startups lapped up $253.1 Mn between December 14 and December 18.",
-    "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
-    "source": "Inc42",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMipwFBVV95cUxOXzBHYnhma2xjRklKcG5oVDhXR3p4MkxCeS1vZXFkbzF1QUJxRXlweldTbUY0UjQwTldQbjQ4Q3J3MTdBM0kzTXcteVcxMDZBSUJaWGx3UTNTV2hVSkJfQ1NYcjFKemZiV0RsY2VLa0RlZGVJOEJpeVM2aC1zd25kOEdQbU00a1JtX0EzVzMyS25XY3I4bWpxd3RzOVRxUWhHZUVkNGtDUQ"
-  },
-  {
-    "id": "ext-abd40800343c",
+    "id": "ext-bd77506ddc45",
     "type": "external",
     "title": "Deep tech gets richer, startup pool shrinks",
     "date": "2026-12-19",
@@ -73,6 +103,21 @@
       "Startups"
     ],
     "gnId": "CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk"
+  },
+  {
+    "id": "ext-fb65bf6ea1d8",
+    "type": "external",
+    "title": "Global tailwinds, policy push and AI draw fresh VC interest to Indian nuclear startups",
+    "date": "2026-12-18",
+    "year": 2026,
+    "summary": "Indian nuclear energy startups pursuing novel technologies are witnessing fresh momentum in venture capital deals, driven by surging demand for round-the-clock clean power",
+    "url": "https://www.moneycontrol.com/news/business/startup/global-tailwinds-policy-push-and-ai-draw-fresh-vc-interest-to-indian-nuclear-startups-14106630.html",
+    "source": "Moneycontrol",
+    "sourceTier": "Business",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMi5AFBVV95cUxNNUxDZkt4c1VBaV9GUi1RYmpDQklvTkxqQVJaSHppYUREMUxUREx0Z0ZTbEtNck95Rjh3c1E1c2VSQkoyM1RZT1B2R3B6b1ppNHhoNWRvSnRlUy1NWWt0TEN0dDllb3JiR3VoZ3BpSEdBSmNaMlRNd2UtTnNoaGh4LVVyLThwYUhNQmJfSHNvdFBWZzcySmwwT1NodTRucEV4MTI2XzJzRlFaa3FjeEROZlE4N29Pd05lbVFBXzloQWdiT2VPR0NvUFJDQXlwb1BVODNkVlpVbDE0UFg3YjZ6Zlo1UkzSAeoBQVVfeXFMTXZpRTdRYnFuQ1pqdXhGSkRWS0JvX2gzWlRZMUlIWENCYWRHT3JnX2JPbi04M3NZTjctWWZObmxMdlczNUgtME5vR3ZPSmFPQ1BkWHVkX3V3M0V6OW5TUDRBMDJvZHo5YTlUazgwNmViTERmTkdvNGNhTzd5YXRETGptSW90ZkplQWJOZ0Zndnh1X3VqNjRkbzlGRHhjNXlaQThrRG14ZWcwcjdlakxURXJIQXVHbm03OFJabXdyTk5pRVU4VGdfUWlVSHo5LXFDUjJjWXpMZUhJRHNYaXpBaWJobWhENDFvNXdn"
   },
   {
     "id": "ext-8f2c057f17cd",
@@ -120,34 +165,34 @@
     "gnId": "CBMiygFBVV95cUxQWUczOVhBckNKcWRwT2kzMmkxbWNQYmxZNDd4LXByRUhMc0NIWHdmRUY1czFXN1dtSlRPME10ZXlEd2d4TnZxeVhENkhEelQtSUxyMElBRFNmdFYtRXQyQndEaHdMQUlMSTV6aGQ5cnUydEJWSFEzZG14b3R5M1BTQkdDdUpORUhDTGhSVm1tdnpWSTVGcm5UUU1ZYS1HUFp0bWNORV80YW1ibzN2ZGZFTUxQdVhaajdrN2R0TVlkSmk5UjY4TVl2eld3"
   },
   {
-    "id": "ext-d33bea50fcf2",
+    "id": "ext-d8977d988581",
     "type": "external",
-    "title": "Indian Startup IPO Tracker 2026",
-    "date": "2026-12-13",
+    "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
+    "date": "2026-12-16",
     "year": 2026,
-    "summary": "As per Inc42 data, 29 startups have already filed their DRHPs, while another 25 are in various stages of finalising their IPO plans.",
-    "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-    "source": "Inc42",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN"
-  },
-  {
-    "id": "ext-3706f5d5e417",
-    "type": "external",
-    "title": "Beyond Next Ventures, VeeVault, Vee Technologies to support India's semicon industry",
-    "date": "2026-12-12",
-    "year": 2026,
-    "summary": "The initiative seeks to deepen participation of Japanese tech companies in India amid the Global Capability Centre (GCC) and semiconductor boom.",
-    "url": "https://electronics.economictimes.indiatimes.com/news/startups-funding/beyond-next-ventures-veevault-vee-technologies-to-support-indias-semicon-industry/136644092",
-    "source": "The Economic Times",
-    "sourceTier": "Business daily",
+    "summary": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
+    "source": "Bloomberg",
+    "sourceTier": "Wire",
     "tags": [
       "Business"
     ],
-    "gnId": "CBMi9AFBVV95cUxOb2dvUFk5dzNlOHJYWDlxLTRmeVB4cjhsUVg0NEFvVTJYN2hNOXRjZDRWS1BMTEd0djZKTk1tVDFwSWlEZGlwVS1nN2JyQ0lGejBhNE10TFhteDZOQXlIc3dIVi0yUEdXTmNMaHRUNnlvM0ptd05iSTUtUWZSZHRjeEFWdWZ5YnE2TUJoSU9EMm5JWm9nQVM1NGwySlJPNDNQR2N5VDhUT2k0d05xdUJ6MG9EbkRfWE9IcVUyaDZqREsxaUVmRk5NQ0lCWF9zem8zMTFDdUpqRlh3aWVwcDdBOEZrWEdDTXg2Nkd2aWZNcE11dW5y0gH6AUFVX3lxTE5wMzJ1cGppUW1UU1Q1SDlxbGFLenRCR2xKNDhGVmxlaVNvSkM1Z2NKOTlrWVFBd1pqSU9QSEZLbG91MEJiZ3VZaWlyU0liOWNuVmpKWGI4b2JRMmpXak1PUFRiS1BPZnJ4M3EwSU04M2ZFZ185OEdVc25hNm9rY2NsbDNMNmtRUy13LXZYRThwLXFEM3ljWTh5QjRxUm92cE1PZFowazFUdFVKeV9aTHI4OEV3dnhZbFZya2IwT1BRdjJJZnRPV0cwSFNyckdLSklfbXVGd05fcVM5eDVnUDgwM0F6dXRETmJEY2V2YndVeVBzR0VJczFrRFE"
+    "gnId": "CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ"
+  },
+  {
+    "id": "ext-8bb8c838c9bc",
+    "type": "external",
+    "title": "India-US trade deal: Startups across apparel, manufacturing, deeptech eye bigger share of American market",
+    "date": "2026-12-15",
+    "year": 2026,
+    "summary": "A potential shift in global sourcing, preferential access for labour-intensive exports and lower compliance costs could open opportunities for Indian startups, though manufacturing scale and execution will determine how much they gain, founders told Moneycontrol.",
+    "url": "https://www.moneycontrol.com/news/business/startup/india-us-trade-deal-startups-across-apparel-manufacturing-deeptech-eye-bigger-share-of-american-market-14104651.html",
+    "source": "Moneycontrol",
+    "sourceTier": "Business",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMi-wFBVV95cUxOY20tcnA3OGx4WmpmR3d5UktZVnlFRGJWTFhJTEdueHZkaGhpNi1zZUxVekgzeUN3a1RUTHEtN2prTmdsUXBDS3QzcEc1ZTU2bHVrTmtxMmtNanVQXy1hNnhxX1ZzNTdMSW1GQWVNbEktdlQ0dFVobVdxS3U1clp4d004M0FEUmlPWnVwdmV2V1BBMTA4Y1cyeHFYRjAwZmNFTFQxNllUSWFXX0lXMW9uNjI3cXVBZldQZGNQNlNfR2xBOXVJSDZuZmpMVmhFZ3Z4QWtkcDloaUpzU3EtMmhMbDJsMHZqMklXejlxUm9HVElIR29nRGtrZkhFZ9IBgAJBVV95cUxNVVNaMFIwOXR6QnZjanpjenp6cl9LNmVzN2dyYXNYblRaN2JOcUg3SkZUc3J5SXBBak12Q2ZfWnM5bEdjbHM1VllZb0VQeUdXT3ZhbWR2QWZ5RkRENzFSem5HNlpodldiZFJheExsNXNsQWh5OUxiT2pLYWpwN0pxb1kzZ0ptbGhySVdUa1VoRmVXZ1htaHZLSW9zZVpvVG84ZXRsX0IwYm5UcklUaXd3b1EwcWxvRXNzbEhYLWk0SGZfMUVLUHF3RHdQRnZ4X254UjBIcmUzUkN1NnJnZjFqd2d3X2FUOENGd0VUc29fRVo2Z3FFUWRCUFhYTGZyRDN5"
   },
   {
     "id": "ext-a146b5ad7334",
@@ -163,21 +208,6 @@
       "Startups"
     ],
     "gnId": "CBMi4gFBVV95cUxPTDlpTHRydlp0UE55T1p5bU55VGFrTVl3VmhvZDdPY2JVMVZKWnpKSHZpUG9INDVyVVhBOEY2bkh6ejNYX25yQnd2aGdrczdHbWlQM0s4SDdMclk3MmZvWjc0VGlubUVYdXFvLUIzbklLbHlaamdOR0lvN2Y1UzZPeEpBby1fRHZIamczZ3VZbzdFWmk3ME1GejZXdGVMb3hGekZ0dC11RURCN2FQc0draWxEOWFrTUpPa1VuN1c0SXFPX2dOTGlyMVBEdVJDOFRhTTlMN2NpWjRVaDExLW1XbVFR0gHiAUFVX3lxTE9MOWlMdHJ2WnRQTnlPWnltTnlUYWtNWXdWaG9kN09jYlUxVkpaekpIdmlQb0g0NXJVWEE4RjZuSHp6M1hfbnJCd3ZoZ2tzN0dtaVAzSzhIN0xyWTcyZm9aNzRUaW5tRVh1cW8tQjNuSUtseVpqZ05HSW83ZjVTNk94SkFvLV9EdkhqZzNndVlvN0VaaTcwTUZ6Nld0ZUxveEZ6RnR0LXVFREI3YVBzR2tpbEQ5YWtNSk9rVW43VzRJcU9fZ05MaXIxUER1UkM4VGFNOUw3Y2laNFVoMTEtbVdtUVE"
-  },
-  {
-    "id": "ext-9f8541e43122",
-    "type": "external",
-    "title": "From Navi To Raphe mPhibr \u2014 Indian Startups Raised About $410 Mn This Week",
-    "date": "2026-12-12",
-    "year": 2026,
-    "summary": "Homegrown new-age tech ventures cumulatively raised $410.2 Mn this week, up 87.3% from $219 Mn raised in the previous week.",
-    "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
-    "source": "Inc42",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMimwFBVV95cUxOeU5kaXdlWWR6cFBDUF9DOUtqcElUNnBPTDB6SXRXVFB4Mmd0eEJXM01xd0ozcUs1Z0VGVkRHeXIyT3ZVa2NfcGwteXZWTTVLMGs3NGlYM0VuNWM1V214c3Robm1KSWliempQZHNueEFtN3hYZUhwZllGbGtDRHdFTTQxMlRNb0EtS2FaSkFINFcwLUhmQU1RUWVOUQ"
   },
   {
     "id": "ext-0f52a5df5b18",
@@ -208,6 +238,21 @@
       "Startups"
     ],
     "gnId": "CBMimAFBVV95cUxOVFROSHlvWjRzckJfTjQ1eHQ0NUpyeWNxeUJ6THc3VTViOUFwSkhkd0JaaUFTRWpQMWp3bHp3QU1kelB4Y0tsQ2RJeTdLRHRKYWtibEw1X2JDR2tTMElYeV9uUkp6dHpzck5mQXBObHgyaWFCSGlvNmIzX01QS1FTNUFLNDZJOENKakNPNzFMd2VQN3hmejkyOA"
+  },
+  {
+    "id": "ext-5eec93fff8fb",
+    "type": "external",
+    "title": "YourNest invests Rs 6 Cr in battery materials startup GroKalp H2CNT",
+    "date": "2026-12-10",
+    "year": 2026,
+    "summary": "The investment marks the first deployment from YourNest\u2019s recently launched Rs 1,500 crore Fund IV, which focuses on IP-led deeptech companies at the seed to pre-Series A",
+    "url": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603",
+    "source": "Entrackr",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMiqgFBVV95cUxOSUd2YVFhZlNUMTdKMGdndlhnQzJieF9PZ3JKc0EybFEycU1RYWJXMTNUNlpnVUNpcXllNnNLTWN4VjRoWkkzMFJIb3h1UW1ObW1BNHd5QnM0dWUxU1M1OUJpU2k4RnczQmN1ZXhxeTRSYUd4ZkdsU0tyTWVIWEpVUUEtTmJTSUphNUxJbzFmaS1zMXhLWDVIX3ZJd1paNW5jV2plRnBkd0xVQdIBqgFBVV95cUxOSUd2YVFhZlNUMTdKMGdndlhnQzJieF9PZ3JKc0EybFEycU1RYWJXMTNUNlpnVUNpcXllNnNLTWN4VjRoWkkzMFJIb3h1UW1ObW1BNHd5QnM0dWUxU1M1OUJpU2k4RnczQmN1ZXhxeTRSYUd4ZkdsU0tyTWVIWEpVUUEtTmJTSUphNUxJbzFmaS1zMXhLWDVIX3ZJd1paNW5jV2plRnBkd0xVQQ"
   },
   {
     "id": "ext-190a1fe21d71",
@@ -270,6 +315,21 @@
     "gnId": "CBMi8AFBVV95cUxPTDE0cjhpNjhpdDA1OGZzUDN2N00xMHdsd3JYRE9IdHhKRnNrMkJsV2FqUnl5S3ZoQmE2STlXS0tkc0ZFcTlVSUJzcU1IdzFNS3RSUlhuNjR3aTBYdEd4a0hseWs2dFBIMzM1bzNkZlcwaWt4M1lCNWZybG9ndjZXVHgtUHVTWWZVRUh5VlFDTXpaTnJqM3VKT2NfSWI4UUp4UDBBN3I3N29pVm1qdFdzRFN4c2lGZjNGQVhKN1NxVkNRX3BSUmtxX3dWdjBCNzZGQVN4d0xJalE5SkFodU5OblhhOHVEY3Z6OVU3eVNzV2XSAfYBQVVfeXFMT2NxWlVELUpxZVpxNEVmSWNpN3JzR1BKUTNQUkNfM1FVVXItY3JIMkQ4VGRqSXZvbjFaX2VyN0dXZGdueGllT19tSl94elRiZzhTa1dadzZKS19jLTVQWTBSbzRhYzZfVXZwcHo3Mkd5SHZjTjZkYzBEMERFM1JyY1k2MGtLWk1tekt0eVBvc0ZfZzRTajRNVGVNVXR6M1pTdllVM3RfR0xuYVFTeEVJc1JyaXRDSkV5Y01ELV9zMmVGNUdQNVB1ZUlnV0ZKQnBOSE9qLUdQbkJYNU9zaTZEd3JUNExrSURyekhnRHQ5Yk9tZnhGdkRR"
   },
   {
+    "id": "ext-a3f08b9ec607",
+    "type": "external",
+    "title": "A Year Of Pink Slips: Startups And Global Tech Giants Trim Their Teams In 2026",
+    "date": "2026-12-07",
+    "year": 2026,
+    "summary": "Indian startups and tech firms cut over 4,300 jobs in 2026 while pivoting towards operational efficiency and rapid AI adoption.",
+    "url": "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/",
+    "source": "Inc42",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMiowFBVV95cUxPaElJNnF6X1BPQ19Ma19DUVBnTFNUWHlZUDJCTnpYV1ZGbW5hTTBoX0p1X0pMZk9DRU12ZjNGN0FGQURta0p4c0VXSC1qekQwcm5aNGtleWtWczllNUZYS01tYTJGSjR5UG1WXzliWDk2S3Ntd2FLN2pXaUIwNWVIVHZFcXZ1aUlDaGtaTGE4LS15OFNsblAyQzZqTGltMjFCemdv"
+  },
+  {
     "id": "ext-1b635cd17640",
     "type": "external",
     "title": "Government Rolls Out \u20b92,000 Crore Through TDB, Makes \u20b91,000 Crore Available Through BIRAC, as a part of \u20b91 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
@@ -283,6 +343,21 @@
       "Policy"
     ],
     "gnId": "CBMickFVX3lxTE9uWks4cmtVQkVpYkpSOXNBcXZQS3JwOU1uRGlSWEVvQ2h2MEllN25BVF9KcGdTWlpGcHM3R0JMTDVRRHQ1Z2pfbmI4MTFSWkxYUHp2SkRjeUJyeTBYdFVpOHluRkpxU0o3TFpDU2FDR0JKdw"
+  },
+  {
+    "id": "ext-d53d220845c7",
+    "type": "external",
+    "title": "India's Deep-Tech Startups Face a New Challenge: Demand",
+    "date": "2026-12-07",
+    "year": 2026,
+    "summary": "India",
+    "url": "https://www.tice.news/tice-trending/india-deep-tech-startups-market-demand-12873311",
+    "source": "TICE News",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMiiwFBVV95cUxPc2oxN2VRdHNyZEMzQzlBR1ZMSENCNGd3ZEkwdWVQZjNIVkFabk0xOHUxeFZPcTBxZXRsczJBZXRheGRWeVY3Y2J5cjV0UFNlRUVsMU4xbGhUdFFLbGV6WEJvLTZJOXFIdHllbUJzOFpIS3RfaXJfaWdJZ0JDTFNZQ19tam5hQWRpQTNV0gGLAUFVX3lxTE9zajE3ZVF0c3JkQzNDOUFHVkxIQ0I0Z3dkSTB1ZVBmM0hWQVpuTTE4dTF4Vk9xMHFldGxzMkFldGF4ZFZ5VjdjYnlyNXRQU2VFRWwxTjFsaFR0UUtsZXpYQm8tNkk5cUh0eWVtQnM4WkhLdF9pcl9pZ0lnQkNMU1lDX21qbmFBZGlBM1U"
   },
   {
     "id": "ext-d2ef374606e1",
@@ -313,6 +388,21 @@
       "Funding"
     ],
     "gnId": "CBMimgFBVV95cUxNMWJNTUJ1bWJMZVRMNFRjSzh6SS1LaEt6RjJtNUZ2LU9HQm5LLVZ0c3hSMjZ0bkpnSjBuY0dPN1BtNWE0cXRrNENKbWVFVVI4VkNicTRZSmRNN2owMFp4UDVqV1M3Rk8tRHJqLWJ2NnpFXzc2SU1yWUNBcHYtM1ZyY1BXbFc1R29wT1ZNQzBwa3lhbVRDdXBxRXJn0gGiAUFVX3lxTE1hOWxmbmpxanhETmprYzc3NHF6b1IxM3Q4WExQNzBBUzJ1emNILXFMc0ZGTHpVVG9uM0hnTmo3Vk9Wb2xrUThPcXFlTUV4TlNFUk16eC1NOGFLOWZyZVdXekxTTXRjX0ZQcTdRR1pGVEFrTDE1YWI0VzBPcWxIZFQxZmR0aTJFZy1NUGRqZWZFZS1QWWd5bHZvdXczcnk5Y2J3UQ"
+  },
+  {
+    "id": "ext-e9db28abd06b",
+    "type": "external",
+    "title": "Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
+    "date": "2026-12-03",
+    "year": 2026,
+    "summary": "Fifteen Indian startups conducted ESOP buybacks this year, helping more than 1,800 employees unlock wealth worth over \u20b91,975 Cr",
+    "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
+    "source": "Inc42",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMijAFBVV95cUxPWDBaWVhmMzVUV0s1UWR1Vkw5Z19CZUxFVHFhbXJrR0tqN1ZoS2RHWmQ3dERuaHNxemt5dWhTNnAwcmxKX3o1bkxmTHR4RFZoMVZiaTQtd01ULVJpNHd0elctcEpKSXVtM3NFTFRYek1hRm5FNWtjb1g2alBpdVY5TlhCUGN2UjBJNmFwRw"
   },
   {
     "id": "ext-6afe36018635",
@@ -435,6 +525,36 @@
     "gnId": "CBMimAFBVV95cUxQa2RzcmR4OU54Zlh3OWhBclVCUTJQSDE5UVBmUHJaenVmcFVqRVlrM1NGOGxEOTZLX3htUDFfdFY0R3haeU4xSUo4ZU54dmhFSHA5RXltT3NYcmZqYkcycmo5d0N6WGpxNmJfZUNMMDVXdzFlVFNYdmcyRXdhQmFFMzYycV9pUnFTVTRhYmNFNmtVWDVFai03TA"
   },
   {
+    "id": "ext-9a9d0179c195",
+    "type": "external",
+    "title": "No violation of AI scheme in Sarvam's Chinese offerings: Meity secy",
+    "date": "2026-11-25",
+    "year": 2026,
+    "summary": "Meity Secretary S Krishnan said hosting open-source AI models, including Chinese ones, does not violate the India AI Mission's principles or amount to misuse of government incentives",
+    "url": "https://www.business-standard.com/technology/artificial-intelligence/sarvam-hosting-china-ai-models-doesn-t-violate-india-ai-mission-meity-secy-126112501187_1.html",
+    "source": "Business Standard",
+    "sourceTier": "Business daily",
+    "tags": [
+      "Business"
+    ],
+    "gnId": "CBMi9gFBVV95cUxOdXBTRHRpMEhOVGZwV0dpa2pVZnlic1dLYmZxRVFvV1U5eng5bG8zRTZPNDZoQmNaZ1NhUHNtcFBXZkhlY01KMnVCZ0RhcjFQZWpvT1NWX3Q2cUdKaVM0QWNCVHlWV21zLWxweW1senQ2TW9OM2NwTE9MdlA5RGd3VUd1blVvSWo3TXBHc0JaS21wb0V3d1ZWNE5mVml6ZXVOMW1kZ3pyZWl2cEZIMWNsUDRLWFo1T1NNVkJPaFhpQ1JPRmQ4UnJTRnpLMHU4UEJ6a05MdkhrdFJ4RGVzVjB0ZjFEdVU2aW1OVU8xa1g2OWVsX0sxY1HSAfsBQVVfeXFMTkl6YlE2a2p0dmhJSml4OHRqbXVEWUZBQUZZcW5lZS0wYmw5Wks2eUpLTTNyWFlSXzZLeFJ0eWVLLU5ZNC1FU005RGNERUlLZW05OS1DSW9hSEh6UHB0X0JuQmlwWl9Eay1WQ05EMFNWYUdtUzBka2pTdlIzbkNKazYwTnU3REE1YlFXWDVPU21CV3lGTUdFZXRONEFxb184R0pyQzZTT1h3RXNwS2VXZWNZUlNwQjFzSC1wOGJtc0FBMjFlcDBBUzRqcGlpUzBvX3NtdHpoa3c0V00tWk1IdC0xalAxejNnY3JsbTFqYjlNNDlIZ3NxczFkZkE"
+  },
+  {
+    "id": "ext-d4271b54af7f",
+    "type": "external",
+    "title": "Startup news and updates: Daily roundup (November 25, 2026)",
+    "date": "2026-11-25",
+    "year": 2026,
+    "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here\u2019s the roundup for Wednesday, November 25, 2026.",
+    "url": "https://yourstory.com/2026/11/startup-news-and-updates-daily-roundup-november-25-2026",
+    "source": "YourStory",
+    "sourceTier": "Startup trade",
+    "tags": [
+      "Startups"
+    ],
+    "gnId": "CBMijgFBVV95cUxOeEdUQVdZVnZ6em5LNlE2ZWlGbXp1M1pTZFZZQVlobUhIMDYzY0x6Y09Wc0xFVXQwX0tVeGRxYWRKY1FObm1VWXJOai1HWlpIVzN4Vk9PNXZWZ3U5bU56RXQ0MVdYMDJWRGZ6TVpDMVQ0MmRNT0hTTjk0RlV2SlYyNkltUWs1c1Q4aFBhNUd3"
+  },
+  {
     "id": "ext-62eb515cae51",
     "type": "external",
     "title": "Fintech startup Vegapay to raise Rs 38.4 Cr in Series A funding round led by Prosus",
@@ -465,138 +585,18 @@
     "gnId": "CBMi1wFBVV95cUxPTkNmem9tT0g2bnNvbUs5MnQ0cGJabVp0MzVHcG5mb3lmdU03UXJSeWk2YnNfM2hiR0s4MFJqcm5JZmV1dTgzSWtjZVdqNUxvVmI1a056RlpkRlZTam9USnBNX3FWdGVtOGNiZ2ZyblRIWWs2SEoxYTlkYlJwS3ZZQUV5M2tNS1RmaXpmR1hLRTVtWG1neUhQUGFTQVMtRE80VVE1aGtfUEp6Wi1LMzFtaVB4T0hGcmNjUGl4eEFJTHdUall0SXBtQ3BBU0VRM1pLRGkwS2xoZ9IB3AFBVV95cUxNV3FLeHlJM1lmT1MxNHh5U3hrM2R6NkJtOU11ZVBjQmlfNTNFVlNyR3ROM2k3Qjk4eHZRci1YWXRnN3VlclRPbVdSMXdmVWQ2Qldvcm1TUFVIVGdYT09kRW1DNzI1U1Q0UVlvZHZ6QmpzU0VTRTJ5ZUpMdkxyVDlic2JxWll5c2pOa3FYRllyYks4amxUZXhabVRlbEF3Z1dNejR5RUtGckVGcnY0Q3JUWUJnUGxYQzBPODdxelNVOXQ0OWxjeXFXUGZGYlRxZ01qNGRYUUhTMW1ZMF9I"
   },
   {
-    "id": "ext-b8279c20cfce",
+    "id": "ext-129f13405750",
     "type": "external",
-    "title": "VC funding rebounds as startups raise $255M; Women founders driving social change",
-    "date": "2026-11-23",
+    "title": "Scindia announces advisory panel to resolve telecom startup, MSME matters",
+    "date": "2026-11-24",
     "year": 2026,
-    "summary": "Venture capital funding in Indian startups saw a sharp rise this week, propped up by a couple of deals in the $50-million range.",
-    "url": "https://yourstory.com/2026/11/vc-funding-rebounds-women-founders-social-change",
-    "source": "YourStory",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMihAFBVV95cUxQVlZyZUhmSE1RTXVWdTJJbUdXaDNsd0RCd2N0dUtYTXpKSHVKM2tBdzl2bmVHRjE4WHhGRFNLR2p1eTdtOHo3dDJSYkxnLUloLXRDX29ubk5pSWpDX010TU52YkJHY3U1cUZCU2lHZGIzQmMtVFNNblplc3VxQ3BzVXgzeTY"
-  },
-  {
-    "id": "ext-7ffc9de64a2d",
-    "type": "external",
-    "title": "DRDO taps Pune startup olee.space for jam-proof laser links to drones",
-    "date": "2026-11-23",
-    "year": 2026,
-    "summary": "The contract to develop optical communication terminals comes after radio jamming in the Russia-Ukraine war forced drones to rely on fibre-optic tethers for secure communication",
-    "url": "https://www.business-standard.com/companies/start-ups/drdo-taps-pune-startup-olee-space-to-develop-jam-proof-drone-laser-links-126112300967_1.html",
+    "summary": "The advisory panel will address concerns of telecom startups and MSMEs, facilitate government support and help Indian entrepreneurs focus on indigenous technology development.",
+    "url": "https://www.business-standard.com/india-news/scindia-announces-advisory-panel-to-address-telecom-startup-msme-issues-126112400886_1.html",
     "source": "Business Standard",
     "sourceTier": "Business daily",
     "tags": [
       "Business"
     ],
-    "gnId": "CBMi3wFBVV95cUxOTHVmVS0xN1lreklvQWhjSkxOd2M1ZGJNT0FkWHJTX2phQnF0X0RhblFiMzdra1YySnpyekJtaUZ3VjV2MERVbDg0VkZra1UzLW5zQXczYmlub2ZjRUphYWJVTnNTYWpsVkNraE9OSUt1VlVoSWZLVW5ETDNIaHJZOGVKcU9kUFZVZnhMcmE0S0k0eDdlVEZZSHRPUWp3R0lNOWZRVW5ueHp4WkVmWGs1LWdwZ19JTGdTWkdIcm9oMmkxSE1GTFM3dGYzZ2FDYzhzMmlxX2VYbFlSNDk5STFV0gHkAUFVX3lxTE55RVdhNFF2c1c3Q0lfX1E3Rmp3Yzh2ZjNVVXE0WGVzLU8zWVFfRkJyUUxlRjZiWVRwLTVWcHV0bGRnd3Z2ZTMzcEt0UGZXNzl0WEJMNFBuTEIxMkZpUEpuNVF3RjdOaE9pbkxkNnlvSEo1YWk3NUw1TVNzT29FUjRZOUc1cnFDUks2ZFJ5TUk0cjJuNFlQdXJGMmRpOXJMVkxkN1kxRjFuVWlxTlFkSXFndTY2NDdRLVpqTUt5WnBJd3RzcW9xbXA4T0xEa205c2tkYjk2eXRiMTdVakFOb0RzZDN5aA"
-  },
-  {
-    "id": "ext-f973344828ca",
-    "type": "external",
-    "title": "Enterprise data security startup Matters.AI raises Rs 115 Cr in pre-Series A round",
-    "date": "2026-11-23",
-    "year": 2026,
-    "summary": "Matters.AI gives security teams one source of truth for sensitive data, showing where it is, where it has travelled, who or what has touched it, and whether that use was intended.",
-    "url": "https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round",
-    "source": "YourStory",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMirgFBVV95cUxQT081Q194V2NINDNvckV5aTRXekNMRjlKSGlDdTh2Mi1NaEJkYWdJdWwwaktzTDgzMlgtcFhuV1FzYXFWZGs1VjlmMG43M2d5SUpnTjcxcWJBelIwY2tUcllCNlZMSS1OaWNUbWVaX3MtaENvZk5QRlgyNmpQNkFTT1pURWF3ZFNJS0djRFh5dlBKWUtHYzhDcXAyWkZjQW9SOUVLZnhDbWFwcXBtakE"
-  },
-  {
-    "id": "ext-3d99389e0bd1",
-    "type": "external",
-    "title": "Google expands support for Indian startups with AI-focused Momentum push",
-    "date": "2026-11-23",
-    "year": 2026,
-    "summary": "Google's Momentum initiative brings together AI technology, engineering expertise, cloud infrastructure and global platforms to help Indian startups develop products and scale.",
-    "url": "https://www.business-standard.com/technology/tech-reviews/google-expands-support-for-indian-startups-with-ai-focused-momentum-push-126112301052_1.html",
-    "source": "Business Standard",
-    "sourceTier": "Business daily",
-    "tags": [
-      "Business"
-    ],
-    "gnId": "CBMi5AFBVV95cUxOeVpQQW8yZWlsSTVXcEhFcXdNcF83MzFQdjBrdTFLX0VENEZlS3E3SW5SWlh5SHkyaE52Q3ZzYXZ2dnhOd2gwcWx3WXhIRF9vZnFjRF9TVDE5cFhsMnp3VFRDOGs5MnEwd3ZjVXJkVEQwZ3RqeHduaXlKSzBiTWdDRlRoRVluTFhBb1QydmZoSC1oeXRXY2xvZV9BU2VEa3Q0ZldYRmxUcTE0Z2YyN3JZZHM3XzNHTy1XUk5ZTVpqNnRMVi1FdXE1LVlKRWU4cl9zRkpJd3diOFRYMHRpZ2ZWSUxnUV_SAeoBQVVfeXFMUEM5N2piczgxU0xucVJ2ODlJWS1oWFRqUlBUckJ0MldmdGQ3LU02UFVtRkRySkFUVGxxTnFkZnBZQnZBY1FnRFJQTUVfblV4TzNVa2ZoQk1nR1FxRHZOV2VyNDh0V1JHSTRKYkpsOEwwTXlNVUhyNENBTWhFR01ROGhnUDY5X01zZnZaX042VEtCdHFUam9GYVI5eURkOHlVNlVYSGVuVVhrX193VkNtMEJPci1KU1dBQXQ1MUVQZ3VjWHNQNmJNeW04RzE5V3hKbEVsUTlEMnpUY2xHdk10LWJJakYwVDhodGFn"
-  },
-  {
-    "id": "ext-f163aeb74b6b",
-    "type": "external",
-    "title": "India to set up IIT campus in Nepal, PM Modi announces scholarships for Nepali students",
-    "date": "2026-11-23",
-    "year": 2026,
-    "summary": "India will establish an offshore campus of the Indian Institute of Technology (IIT) in Nepal, alongside a startup incubator and an innovation hub, Prime Minister Narendra Modi announced on Monday. The initiatives aim to strengthen educational and technological cooperation between",
-    "url": "https://m.economictimes.com/nri/latest-updates/india-to-set-up-iit-campus-in-nepal-pm-modi-announces-scholarships-for-nepali-students/articleshow/136095799.cms",
-    "source": "The Economic Times",
-    "sourceTier": "Business daily",
-    "tags": [
-      "Business"
-    ],
-    "gnId": "CBMi8AFBVV95cUxQV0ZJSWpmWlBqY3hxQmFWLXZ4M3RKN3V0S1pzdURMdGdVenRQUll1OG13cldNYjl2R0RwSUZkR3NBRDFJdjVPWEExTEIyeHBoT25JeEwxWGpGWi1kTk1DSjhjVnVqVnE4eS1EaWF5Z2thWHV1WF92ZE9waWZLLVNLN0VESzhnYWVjVGRNallBbHNnbmlKRGlleW9Wemc1RDdtd2NIN3BocU9UNXNfNjk1QVR2R2w4aWw5OWRXSXd6Z1ExbHBvbGdCWWJyajQzUW54VEFtdGZ5YTBXT0lLdDl1a19tYWlmMjhmb01rSU9weELSAfYBQVVfeXFMT1pLT00xWV9KbmlqT3Z0M2tGcmc5aTFySWpKN0JkeWhaNExxd0NKS1N3V3B3S2dScG9nbnZCb0xIR1laWU5ueGNPQVFOekZWaWk4ampxWTFrT2VhZDU1S3p6VU9sdGxDUFlaR0FuMVotbGxtNmtmZnM1bHcxNnFQYjJLckp4R2J5QkpCOXdpVDdrYmRieHl4TUctYm5acS1rX1ZDVmVfTW5vVWN2WlZ5NVpVZlk4aTZyY0xiNFJtRDVLVi1wZmg4Uk5fVHBUVm5hcWRqS1NkZHdJcmdWMC05dnRTT1lMcUNienEyWkhLMzJDbHBpWGtn"
-  },
-  {
-    "id": "ext-c64ed51e0c9c",
-    "type": "external",
-    "title": "From Dreamteam To Boba Bhai \u2014 Indian Startups Raised Over $291 Mn This Week",
-    "date": "2026-11-21",
-    "year": 2026,
-    "summary": "Indian startups raised $291.3 Mn between November 16 and November 20, up 1,056% from $25.2 Mn in the previous week.",
-    "url": "https://inc42.com/buzz/from-dreamteam-to-boba-bhai-indian-startups-raised-over-291-mn-this-week/",
-    "source": "Inc42",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMinAFBVV95cUxNSnFpMmlMdEdyT3p4MXYtV0hucUVBdWxwRnJPUkVLVlNJVUdRQjdjZEQxY2wtSkNzdndaVHhhTDBQaV95RXBaM3IxWkdndmFGZ3JvdlRLbThVWGdkY2RUcF9zcFFmVWQ5TzRDTEZKUlFOWldEVHpLY09naWxkb3lhbHhqZTBmNkE5NnFobHlmUDVGQ3FZbnZ1YnRrazA"
-  },
-  {
-    "id": "ext-15d0fe9b8e0d",
-    "type": "external",
-    "title": "Funding and acquisitions in Indian startups this week [Nov 16- Nov 21]",
-    "date": "2026-11-21",
-    "year": 2026,
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeTVzck0ySGtUZHJac2lhZ2lQLWF3ZUZ5bzl0MnZSQ3FhelhOT2pwTlBVRVlRWDNzQ3dMQjA1OTU4UllWVVljeGxuaUZNSlFOS1FVR2NubG5ZbkFodzdXcnlud2JOaDhMN1BXRV8tMW9Sa1VaaHMya3lEZEtIMDQ4bEd6SDVxRVRHV25QbFJhWldkbmRqNGNaSDlFcy1FQWdIVndHMWNkMVptVlkxdVJ4TEtFOU1GM1FIRWExMVhMaVF3UUlXMVRkbEJOcFVzODlZTFJXV21CVTl4NG1JMVFIRGdB0gHiAUFVX3lxTE55NXNyTTJIa1RkclpzaWFnaVAtYXdlRnlvOXQydlJDcWF6WE5PanBOUFVFWVFYM3NDd0xCMDU5NThSWVZVWWN4bG5pRk1KUU5LUVVHY25sblluQWh3N1dyeW53Yk5oOEw3UFdFXy0xb1JrVVpoczJreURkS0gwNDhsR3pINXFFVEdXblBsUmFaV2RuZGo0Y1pIOUVzLUVBZ0hWd0cxY2QxWm1WWTF1UnhMS0U5TUYzUUhFYTExWExpUXdRSVcxVGRsQk5wVXM4OVlMUldXbUJVOXg0bUkxUUhEZ0E?oc=5",
-    "source": "Entrackr",
-    "sourceTier": "Startup trade",
-    "tags": [
-      "Startups"
-    ],
-    "gnId": "CBMi4gFBVV95cUxOeTVzck0ySGtUZHJac2lhZ2lQLWF3ZUZ5bzl0MnZSQ3FhelhOT2pwTlBVRVlRWDNzQ3dMQjA1OTU4UllWVVljeGxuaUZNSlFOS1FVR2NubG5ZbkFodzdXcnlud2JOaDhMN1BXRV8tMW9Sa1VaaHMya3lEZEtIMDQ4bEd6SDVxRVRHV25QbFJhWldkbmRqNGNaSDlFcy1FQWdIVndHMWNkMVptVlkxdVJ4TEtFOU1GM1FIRWExMVhMaVF3UUlXMVRkbEJOcFVzODlZTFJXV21CVTl4NG1JMVFIRGdB0gHiAUFVX3lxTE55NXNyTTJIa1RkclpzaWFnaVAtYXdlRnlvOXQydlJDcWF6WE5PanBOUFVFWVFYM3NDd0xCMDU5NThSWVZVWWN4bG5pRk1KUU5LUVVHY25sblluQWh3N1dyeW53Yk5oOEw3UFdFXy0xb1JrVVpoczJreURkS0gwNDhsR3pINXFFVEdXblBsUmFaV2RuZGo0Y1pIOUVzLUVBZ0hWd0cxY2QxWm1WWTF1UnhMS0U5TUYzUUhFYTExWExpUXdRSVcxVGRsQk5wVXM4OVlMUldXbUJVOXg0bUkxUUhEZ0E"
-  },
-  {
-    "id": "ext-12aaa04f3919",
-    "type": "external",
-    "title": "Indian space startup SatSure raises \u20b960 crore from govt-backed space fund",
-    "date": "2026-11-20",
-    "year": 2026,
-    "summary": "The investment is part of a \u20b9200 crore Series B round that includes fresh equity, venture debt and secondary transactions, which the Bengaluru-based startup expects to close by December 2026",
-    "url": "https://www.business-standard.com/companies/start-ups/indian-space-startup-satsure-raises-60-crore-from-govt-backed-space-fund-126112000381_1.html",
-    "source": "Business Standard",
-    "sourceTier": "Business daily",
-    "tags": [
-      "Business"
-    ],
-    "gnId": "CBMi3wFBVV95cUxQd2w5SkpEdU5TVFFoTlBQUDdob0plSE0ya2lSZno2VkVDOVhIQVF0LTNVdHl4NFd5V2dhOHZXZGY2cDcybzdLRml1cHkxSTVwXzBHbUE3MVZocGE0ZHRJYU1UdENqeEFlQ1FPb0JWVmpRbWFBNndkVFBUWVk1Wlg1R1NmWFo4djJuWVZtbXJ3dHNoa1FEUllTUFctU20yLTZlWUFNQlB2MzUwcDQwUW1EVEFtaVVpZ3V3bG14dUphQUFucjBIYWVTVDlpdldqb0wzS2xDMERPWkNYNUVfSk5r0gHkAUFVX3lxTFB4dW1mWl9HSGlPRWxYZTZNWnRYNlBlOVdod19xMnlOYzQwMzN2eDJER3RuQ05NRnhnU0owR3M0ZURSdW5Ja1B4WGFJXzlhVWdGLXIwX0o5Tng4UHpUN3M3eUs1d1owMEQzYW5aWEtiSDZZYzhEZ3M5dFB4a3g0TF9rcGljcXQyTmZ2UDZQcW9mSGxBT3IyWWdubWlMWXBSdms1a3FubDhKalNXQktNQnJLeTdGaXdpTEUwazNpb3c1Vm1jYkpFMG1hZ0lxX080Z3JVUXNPeVhWRFJ5dzJBck9wVHFoZA"
-  },
-  {
-    "id": "ext-96d0e8214ad9",
-    "type": "external",
-    "title": "Nearly nine months on, BIRAC yet to name startups under RDI fund",
-    "date": "2026-11-20",
-    "year": 2026,
-    "summary": "Seven to eight biotech startups shortlisted, but negotiations over funding terms and equity dilution delay formal selection and disbursement",
-    "url": "https://www.business-standard.com/companies/news/nearly-nine-months-on-birac-yet-to-name-startups-under-rdi-fund-126112000004_1.html",
-    "source": "Business Standard",
-    "sourceTier": "Business daily",
-    "tags": [
-      "Business"
-    ],
-    "gnId": "CBMizAFBVV95cUxQRHJ6M0VhQ1VoanpqY05WTS1CbFl5a3dqdDE4QXJmS0hOQUo3cUdLNjVuVzJXS1JnZm9PWnFvZXlYR0ZpRGxEc2dISmhFZUMyeEhfRXNOcE5lOUlmTllsZGVpY3VMYVJpdnhrQlZkNXpwVkI2SHBFSmlvcF9nWmtxZXdkaU5yd3ZTUVVqR2NHMFJqT3MwV0F6ZjRwQUVrMEs1cEp4emp1YVJld2M5Skltak9VQ2hrcU1hSWNLNThLdmREWElLLS1IVWt0dTDSAdIBQVVfeXFMUEdpWFJ4Z21ONFBWdExvV09KOXZzeVBNMUtvOEwwQm1rN3plS2RMM2FkaFRKd01LQkl0TkkxaVFBZFh0Nk44RW8wTi16TFNkbjRwaGtlTU8xZGIwR2xPZWlrWGhRYTVqMTBXRDk1RDU0MVptRmFrUm9GV0ZhMFdBOFhvc2F0bDI3VzhTM2czZzlrcGJoSzgwbG5QWGNHUEY3NUJicXVjSlQ2MWNIZ0dnVGQ3bWtvSDMxRVlzZ0RDZlJmZTZjX1RfRGRJSi04RmN5RnJ3"
+    "gnId": "CBMi0gFBVV95cUxORzYtX0pvSGRiN3N4LW1pY0Y2Z0FwbFlMYk9la3hqQmFjbktjYkZURC1YS1lMUnJKUGVkR3c3Sm5tLUFXbjV6VERlY0ZMY3ZVRFVkdzhXeGp1b2NFU1RKbEYycGtYOElKME9OeE1TOVlMVlJ0REJhNjFGdXJ3Ty1pMnFrM3dfYjNTVnNfN1J6Z2NlZjZSYkhKMUJHOWs5cWYybFFkdTRyZlhsYjJ5Q0VtTm9lWlpLbGo1bWZnTHlzU0o2NC04dGI4UFU5Zk9SSDBqLUHSAdcBQVVfeXFMTWFWUzZPMEdmYjkyS1U5N0pPSzZYc1BiaXR2WlBhNGNhdEwxQXVaMHhGQnNjVHRicGozYnpMMUFsM2pBYTB1STA5VTlVbHRWNk1CSVlDajc0aE9aR05sVmQ0dXB2b081ZnhERkg3eTJsSDEza1NacUVpdjItUXlOYUF2dHVZZ2F2VjJUZDhlLWRtYV9aVG8tNmdyQ2oyRzBUbHdXczZuWlRNemVTZGpVZlByMzBwNEZ0YVN5N3pOZ1dJajRlRW8wUHliRl9oZml2WFI4Mzl2RVE"
   }
 ]
